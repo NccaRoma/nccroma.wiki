@@ -100,7 +100,7 @@ Save disk space keeping a maximum fixed releases in your hosts
 Choose between SCP, RSYNC, GIT, SVN, HTTP Download or S3 GET deployment strategies (optional unarchive step included)
 Main workflow
 
-Ansistrano deploys applications following the Capistrano flow.
+Ansistrano deploys applications [Ncc Roma](http://www.localiromaeventi.com/ncc-roma/) following the Capistrano flow.
 
 Setup phase: Creates the folder structure to hold your releases
 Code update phase: Puts the new release into your hosts
